@@ -21,7 +21,7 @@
 <div class="wrap narrow">
 
 <h1>Privacy policy</h1>
-<p class="updated">Last updated: 8 December 2026</p>
+<p class="updated">Last updated: 21 December 2026</p>
 
 <p>MeetOps is an app for swim meet officials, with a server that the meet's organisers run on a PC at the pool. This policy covers the MeetOps app and MeetOps Server.</p>
 
@@ -31,7 +31,10 @@
 <p>The meet's organisers (usually the host club) run the MeetOps server and decide who joins the meet, so they are responsible for the swimmers' information at their meet, as they already are for Meet Manager. MeetOps is the tool they use. We never see that information.</p>
 
 <h2>What the app receives from the meet's server</h2>
-<p>Once a mobile device joins a meet with the meet's code, the server sends it the meet's start lists and results: swimmers' names, ages, clubs, entry times and times, as Meet Manager has them. These are kept in the mobile device's memory only, never saved to its storage, and are cleared when the meet ends or the mobile device leaves it. The code changes every meet, so a mobile device from an earlier meet can't see a new one.</p>
+<p>Once a mobile device joins a meet with the meet's code, the server sends it the meet's start lists and results: swimmers' names, ages, clubs, entry times and times, as Meet Manager has them. These are kept in the mobile device's memory only, never saved to its storage, and are cleared when the meet ends or the mobile device leaves it. The code changes every meet, so a mobile device from an earlier meet can't see a new one. (If the server is restarted on the same meet the same day, the code stays the same, so mobile devices already in the meet carry on.)</p>
+
+<h2>Live times for parents and coaches</h2>
+<p>The organisers can also give out a separate <strong>parents' code</strong>, never the officials' code. With it, parents and coaches can follow the meet in the MeetOps app or in a web browser on the pool's Wi-Fi, with no internet connection needed. The server sends them only start lists, the heat on now and official results. It never sends backup or hand times, finish orders, the referee's sign-off or the Wi-Fi password. Swimmers' names are shown only if the organisers choose to show them; otherwise parents and coaches see clubs only. As with officials' devices, this information is kept in memory only and never saved. The app or browser remembers only the code and choices such as a club to follow. Anything a parent or coach sends to the server is ignored.</p>
 
 <h2>What the app sends to the meet's server</h2>
 <ul>
@@ -53,7 +56,8 @@
 <p>MeetOps Server runs on the organisers' own PC. It reads Meet Manager's files and, in Companion mode, the timing console's printer log. It keeps:</p>
 <ul>
   <li>in Standalone mode, the lane times sent from mobile devices, in a file on that PC, so a restart loses nothing;</li>
-  <li>for the referee's sign-off, a record of what was signed, with the referee's name, STO number and signature, and the signed results pack it writes. These are for the organisers to send to their district as they would paper results.</li>
+  <li>for the referee's sign-off, a record of what was signed, with the referee's name, STO number and signature, and the signed results pack it writes. These are for the organisers to send to their district as they would paper results. If the organisers set up email in the server's window, the referee can have the server PC email the pack to the district from the club's own email account. The account's password is kept encrypted on that PC. We never receive the pack or the email;</li>
+  <li>the meet's codes (the officials' and parents' codes and the joined devices' sign-ins), in a file on that PC, so a restart on the same day doesn't make everyone join again. A new day or a new meet makes new codes.</li>
 </ul>
 <p>Everything else the server holds only while the meet runs. Files it keeps stay on the organisers' PC; they decide how long to keep them.</p>
 
@@ -65,11 +69,11 @@
 <h2>Screens at the pool</h2>
 <p>The organisers can show the meet on a TV or the pool's scoreboard. The TV shows swimmers' names by default, and the organisers can turn names off.</p>
 
-<h2>The camera</h2>
-<p>The app uses the camera only to scan a meet's join code (or the Wi-Fi's code). It takes no photos or video.</p>
+<h2>The camera and torch</h2>
+<p>The app uses the camera only to scan a meet's join code (or the Wi-Fi's code). It takes no photos or video. On the starter screen the app can flash the device's torch once at the start, for deaf or hard-of-hearing swimmers; this uses the torch only and records nothing.</p>
 
 <h2>Children</h2>
-<p>Many swimmers are children. Their information comes from the meet's own Meet Manager, goes only to mobile devices that have joined that meet with its code, and isn't saved on those mobile devices. The only information we, the makers, ever hold is a club's licence details, above: never swimmers' or officials' information.</p>
+<p>Many swimmers are children. Their information comes from the meet's own Meet Manager, goes only to mobile devices and browsers that have joined that meet with one of its codes, and isn't saved on those mobile devices. The only information we, the makers, ever hold is a club's licence details, above: never swimmers' or officials' information.</p>
 
 <h2>Changes to this policy</h2>
 <p>If MeetOps changes what it does with information, this page will be updated before that version is released, and the date at the top will change.</p>
